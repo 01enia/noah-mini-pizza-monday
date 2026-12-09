@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Meet Alexa and Kenia from Pet Care by Lexenia." />
+    <meta name="theme-color" content="#edf4e9" />
+    <title>Meet the team — Pet Care by Lexenia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="Pet Care by Lexenia home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        pet care <span class="brand-name">by Lexenia</span><span class="brand-period">.</span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open menu"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html#services">What we do</a>
+        <a href="index.html#about">Our approach</a>
+        <a class="nav-cta" href="index.html#book">Let’s chat <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="team-page" id="top">
+      <section class="team-intro section-wrap">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> The people behind the paws</p>
+        <h1>Meet <span>our team.</span></h1>
+        <p class="team-intro-copy">A little more about the people who make every visit feel personal.</p>
+      </section>
+
+      <section class="team-profile team-profile--alexa" aria-labelledby="alexa-title">
+        <div class="team-profile-inner section-wrap">
+          <div class="team-photo team-photo--alexa" role="img" aria-label="Photo placeholder for Alexa">
+            <span>Alexa photo</span>
+          </div>
+          <div class="team-bio">
+            <p class="eyebrow">Pet care, with heart</p>
+            <h2 id="alexa-title">Alexa</h2>
+            <p>Add Alexa’s introduction, experience, and favorite things about caring for pets here.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-profile team-profile--kenia" aria-labelledby="kenia-title">
+        <div class="team-profile-inner team-profile-inner--reverse section-wrap">
+          <div class="team-photo team-photo--kenia" role="img" aria-label="Photo placeholder for Kenia">
+            <span>Kenia photo</span>
+          </div>
+          <div class="team-bio">
+            <p class="eyebrow">Here for every kind</p>
+            <h2 id="kenia-title">Kenia</h2>
+            <p>Add Kenia’s introduction, experience, and favorite things about caring for pets here.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html#home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        pet care <span class="brand-name">by Lexenia</span><span class="brand-period">.</span>
+      </a>
+      <p>Good care for the ones who make life good.</p>
+      <a class="back-top" href="#top">Back to the top ↑</a>
+      <small>© <span id="year"></span> Pet Care by Lexenia</small>
+    </footer>
+  </body>
+</html>
